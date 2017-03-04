@@ -11,3 +11,6 @@ Welcome to the GUISUVPay wiki!
 4. cert中存放微信的证书（记得要在测试的电脑上安装此证书哦）
 5. 本项目使用的日志是NLog，默认会写在C:\Temp下，可以通过修改NLog.config来修改日志路径和方式（如想把日志写到数据库）
 6. 本项目引入了swagger来作为测试的文档工具，方便对接方使用和测试
+
+##GUISUVPay APIs如下图：
+![Alt text](http://www.dlsaiko.net/GUISUVPayActions.png "GUISUVPay API")
